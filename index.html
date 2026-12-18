@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#1b1622">
+  <title>Cartouche Sauvage</title>
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <script type="module" crossorigin src="./assets/index-CLvNMDPf.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/engineStore-Bn2tApal.js">
+  <link rel="modulepreload" crossorigin href="./assets/logger-CuBYPcDK.js">
+  <link rel="modulepreload" crossorigin href="./assets/shaderStore-D-XQlhUT.js">
+  <link rel="modulepreload" crossorigin href="./assets/precisionDate-VZ9PrzKs.js">
+  <link rel="modulepreload" crossorigin href="./assets/performanceConfigurator-UtxC_Odd.js">
+  <link rel="modulepreload" crossorigin href="./assets/internalTexture-B3djGrls.js">
+  <link rel="modulepreload" crossorigin href="./assets/thinEngine.pure-CEd_FLY_.js">
+  <link rel="modulepreload" crossorigin href="./assets/halfFloat-C0eaFAs1.js">
+  <link rel="modulepreload" crossorigin href="./assets/bufferUtils-BHVpXc8e.js">
+  <link rel="modulepreload" crossorigin href="./assets/buffer.pure-DTw4Tjt8.js">
+  <link rel="modulepreload" crossorigin href="./assets/math.scalar.functions-Bcxiuh2E.js">
+  <link rel="modulepreload" crossorigin href="./assets/math.color.pure-yyBn28n6.js">
+  <link rel="modulepreload" crossorigin href="./assets/sphericalPolynomial.pure-BBUafa61.js">
+  <link rel="modulepreload" crossorigin href="./assets/decorators-XvDQxIAV.js">
+  <link rel="modulepreload" crossorigin href="./assets/decorators.serialization-CbpMXCRP.js">
+  <link rel="modulepreload" crossorigin href="./assets/baseTexture.pure-DXBa17k5.js">
+  <link rel="modulepreload" crossorigin href="./assets/drawWrapper-CNI52cl1.js">
+  <link rel="modulepreload" crossorigin href="./assets/tools.pure-DiJ3OXlv.js">
+  <link rel="modulepreload" crossorigin href="./assets/smartArray-BRfcgNbX.js">
+  <link rel="modulepreload" crossorigin href="./assets/lightConstants-DVAtkuUl.js">
+  <link rel="modulepreload" crossorigin href="./assets/sceneComponent-B1lRuSLo.js">
+  <link rel="modulepreload" crossorigin href="./assets/math.plane-SsrXIpJ3.js">
+  <link rel="modulepreload" crossorigin href="./assets/scene.pure-Dv9tEirB.js">
+  <link rel="modulepreload" crossorigin href="./assets/animation.pure-DPCU1Waq.js">
+  <link rel="modulepreload" crossorigin href="./assets/effectRenderer.pure-BHc5L69x.js">
+  <link rel="modulepreload" crossorigin href="./assets/material.pure-BUD9_6gO.js">
+  <link rel="modulepreload" crossorigin href="./assets/constants-S2bOJvOr.js">
+  <link rel="modulepreload" crossorigin href="./assets/texture.pure-PI99FUBe.js">
+  <link rel="modulepreload" crossorigin href="./assets/objectModelMapping-BaoFcw_d.js">
+  <link rel="modulepreload" crossorigin href="./assets/postProcess.pure-Bc3F7s30.js">
+  <link rel="modulepreload" crossorigin href="./assets/textureTools-BqGLkwyz.js">
+  <link rel="modulepreload" crossorigin href="./assets/math.color-kPTT3Wmy.js">
+  <link rel="modulepreload" crossorigin href="./assets/animatable.pure-DfvwdpsE.js">
+  <link rel="modulepreload" crossorigin href="./assets/material.detailMapConfiguration-DhZ2M3Ve.js">
+  <link rel="modulepreload" crossorigin href="./assets/renderTargetTexture.pure-BYutwtvb.js">
+  <link rel="modulepreload" crossorigin href="./assets/dumpTools.pure-bJCnEmEV.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-Ce_HnpGe.css">
+</head>
+<body>
+  <canvas id="game" touch-action="none"></canvas>
+  <div id="crt" hidden></div>
+  <canvas id="debugview" hidden></canvas>
+  <div id="cartridge"></div>
+  <div id="hud">
+    <div id="hint"></div>
+    <div id="team" hidden></div>
+    <div id="fps" hidden></div>
+    <div id="saving" hidden></div>
+  </div>
+  <div id="noise"></div>
+  <div id="era"></div>
+  <div id="tip"></div>
+  <button id="bubble" hidden></button>
+  <div id="select"></div>
+  <div id="touch" hidden></div>
+  <div id="battle" hidden></div>
+  <div id="dialogue" hidden></div>
+  <div id="report" hidden></div>
+  <button id="menu-button" hidden></button>
+  <div id="endcard" hidden></div>
+  <div id="shell" hidden></div>
+  <div id="bench" hidden></div>
+  <div id="intro" hidden></div>
+  <div id="epilogue" hidden></div>
+  <div id="credits" hidden></div>
+  <div id="loading">Souffle dans la cartouche&#8239;!</div>
+  <div id="site" hidden></div>
+  <script>
+    // un navigateur qui ne lit pas le jeu le dit ici, au lieu de rester sur la ligne de chargement
+    window.onerror = function () {
+      document.getElementById("loading").textContent = "Ce navigateur est trop ancien pour le jeu\u202f: essaie " +
+        "un Chrome, un Edge, un Firefox ou un Safari récent.";
+    };
+    if (!("noModule" in HTMLScriptElement.prototype)) window.onerror();
+  </script>
+  <noscript>Le jeu a besoin de JavaScript pour démarrer.</noscript>
+  <div id="warning" hidden></div>
+  <div id="rotate"></div>
+  <div id="crash" hidden></div>
+  <div id="unsupported" hidden></div>
+</body>
+</html>

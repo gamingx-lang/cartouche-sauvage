@@ -1,0 +1,200 @@
+{
+  "title": "Prés 8-Bit",
+  "tempo": 132,
+  "key": "D",
+  "stepsPerBeat": 4,
+  "intro": 64,
+  "loop": 512,
+  "channels": [
+    {
+      "name": "mélodie",
+      "instrument": "lead",
+      "volume": 1,
+      "order": [
+        "intro",
+        "hook climb hook home",
+        "hook climb hook lift",
+        "bridge1 bridge2",
+        "hook climb hook home"
+      ],
+      "patterns": {
+        "intro": [
+          "- - - - - - - - - - - - - - - -",
+          "- - - - - - - - - - - - - - - -",
+          "- - - - - - - - - - - - - - - -",
+          "- - - - - - - - - - - - - - - -"
+        ],
+        "hook": [
+          "A4 . D5 E5 F#5 . . . E5 . D5 . B4 . . .",
+          "G4 . C5 D5 E5 . . . D5 . C5 . A4 . . ."
+        ],
+        "climb": [
+          "B4 . D5 E5 G5 . . . A5 . B5 . D6 . . .",
+          "C#6 . . . B5 . A5 . E5 . . . . . - -"
+        ],
+        "home": [
+          "B4 . D5 E5 G5 . . . A5 . G5 . E5 . . .",
+          "F#5 . . E5 D5 . . . . . . . - - - -"
+        ],
+        "lift": [
+          "B4 . D5 E5 G5 . . . A5 . B5 . C#6 . . .",
+          "E6 . . . . . C#6 . A5 . . . - - - -"
+        ],
+        "bridge1": [
+          "G5 . . . . . A5 B5 D6 . . . . . . .",
+          "C#6 . . . . . B5 A5 E5 . . . . . . .",
+          "C#6 . . . . . B5 A5 F#5 . . . . . . .",
+          "D6 . . . C#6 . B5 . F#5 . . . . . . ."
+        ],
+        "bridge2": [
+          "G5 . . . . . F#5 E5 B5 . . . . . . .",
+          "A5 . . . . . B5 A5 C#6 . . . . . . .",
+          "D6 . . . B5 . . . G5 . . . B5 . . .",
+          "C#6 . B5 . A5 . G5 . E5 . C#5 . B4 . - -"
+        ]
+      }
+    },
+    {
+      "name": "harmonie",
+      "instrument": "arp",
+      "volume": 1,
+      "order": [
+        "intro",
+        "arps",
+        "echo",
+        "pad",
+        "rise"
+      ],
+      "patterns": {
+        "intro": [
+          "- - - - - - - - - - - - - - - -",
+          "- - - - - - - - - - - - - - - -",
+          "B3 D4 G4 D4 B3 D4 G4 D4 B3 D4 G4 D4 B3 D4 G4 D4",
+          "A3 C#4 E4 C#4 A3 C#4 E4 C#4 A3 C#4 E4 C#4 A3 C#4 E4 C#4"
+        ],
+        "arps": [
+          "D4 F#4 A4 F#4 D4 F#4 A4 F#4 D4 F#4 A4 F#4 D4 F#4 A4 F#4",
+          "C4 E4 G4 E4 C4 E4 G4 E4 C4 E4 G4 E4 C4 E4 G4 E4",
+          "B3 D4 G4 D4 B3 D4 G4 D4 B3 D4 G4 D4 B3 D4 G4 D4",
+          "A3 C#4 E4 C#4 A3 C#4 E4 C#4 A3 C#4 E4 C#4 A3 C#4 E4 C#4",
+          "D4 F#4 A4 F#4 D4 F#4 A4 F#4 D4 F#4 A4 F#4 D4 F#4 A4 F#4",
+          "C4 E4 G4 E4 C4 E4 G4 E4 C4 E4 G4 E4 C4 E4 G4 E4",
+          "B3 D4 G4 D4 B3 D4 G4 D4 A3 C#4 E4 C#4 A3 C#4 E4 C#4",
+          "D4 F#4 A4 F#4 D4 F#4 A4 F#4 D4 F#4 A4 F#4 D4 F#4 A4 F#4"
+        ],
+        "echo": [
+          "- - - A4' . D5' E5' F#5' . . . E5' . D5' . B4'",
+          "- - - G4' . C5' D5' E5' . . . D5' . C5' . A4'",
+          "- - - B4' . D5' E5' G5' . . . A5' . B5' . D6'",
+          "- - - C#6' . . . B5' . A5' . E5' . . . .",
+          "- - - A4' . D5' E5' F#5' . . . E5' . D5' . B4'",
+          "- - - G4' . C5' D5' E5' . . . D5' . C5' . A4'",
+          "- - - B4' . D5' E5' G5' . . . A5' . B5' . C#6'",
+          "- - - E6' . . . . . C#6' . A5' . . . -"
+        ],
+        "pad": [
+          "@pad B4 . . . . . . . D5 . . . . . . .",
+          "C#5 . . . . . . . E5 . . . . . . .",
+          "A4 . . . . . . . C#5 . . . . . . .",
+          "B4 . . . . . . . D5 . . . . . . .",
+          "G4 . . . . . . . B4 . . . . . . .",
+          "A4 . . . . . . . C#5 . . . . . . .",
+          "B4 . . . . . . . D5 . . . . . . .",
+          "C#5 . . . . . . . E5 . . . . . . ."
+        ],
+        "rise": [
+          "D4 F#4 A4 D5 D4 F#4 A4 D5 D4 F#4 A4 D5 D4 F#4 A4 D5",
+          "C4 E4 G4 C5 C4 E4 G4 C5 C4 E4 G4 C5 C4 E4 G4 C5",
+          "B3 D4 G4 B4 B3 D4 G4 B4 B3 D4 G4 B4 B3 D4 G4 B4",
+          "A3 C#4 E4 A4 A3 C#4 E4 A4 A3 C#4 E4 A4 A3 C#4 E4 A4",
+          "D4 F#4 A4 D5 D4 F#4 A4 D5 D4 F#4 A4 D5 D4 F#4 A4 D5",
+          "C4 E4 G4 C5 C4 E4 G4 C5 C4 E4 G4 C5 C4 E4 G4 C5",
+          "B3 D4 G4 B4 B3 D4 G4 B4 A3 C#4 E4 A4 A3 C#4 E4 A4",
+          "D4 F#4 A4 D5 D4 F#4 A4 D5 D4 F#4 A4 D5 D4 F#4 A4 D5"
+        ]
+      }
+    },
+    {
+      "name": "basse",
+      "instrument": "bass",
+      "volume": 1,
+      "order": [
+        "one",
+        "one home",
+        "one lift",
+        "bridge",
+        "one home"
+      ],
+      "patterns": {
+        "one": [
+          "D2 . D3 . D2 . D3 . D2 . D3 . D2 . A2 .",
+          "C2 . C3 . C2 . C3 . C2 . C3 . C2 . E2 .",
+          "G2 . G3 . G2 . G3 . G2 . G3 . G2 . B2 .",
+          "A2 . A3 . A2 . A3 . A2 . G2 . F#2 . E2 ."
+        ],
+        "home": [
+          "D2 . D3 . D2 . D3 . D2 . D3 . D2 . A2 .",
+          "C2 . C3 . C2 . C3 . C2 . C3 . C2 . E2 .",
+          "G2 . G3 . G2 . G3 . A2 . A3 . G2 . E2 .",
+          "D2 . D3 . D2 . D3 . D2 . D3 . D2 . A2 ."
+        ],
+        "lift": [
+          "D2 . D3 . D2 . D3 . D2 . D3 . D2 . A2 .",
+          "C2 . C3 . C2 . C3 . C2 . C3 . C2 . E2 .",
+          "G2 . G3 . G2 . G3 . A2 . A3 . A2 . A3 .",
+          "A2 . A3 . A2 . A3 . E3 . C#3 . B2 . A2 ."
+        ],
+        "bridge": [
+          "G2 . . G2 . . G2 . G2 . . G2 . . B2 .",
+          "A2 . . A2 . . A2 . A2 . . A2 . . G#2 .",
+          "F#2 . . F#2 . . F#2 . F#2 . . F#2 . . A#2 .",
+          "B2 . . B2 . . B2 . A2 . . G2 . . F#2 .",
+          "E2 . . E2 . . E2 . E2 . . G2 . . E2 .",
+          "F#2 . . F#2 . . F#2 . F#2 . . A2 . . F#2 .",
+          "G2 . . G2 . . G2 . G2 . . G2 . . B2 .",
+          "A2 . . A2 . . A2 . A2 . G2 . F#2 . E2 ."
+        ]
+      }
+    },
+    {
+      "name": "batterie",
+      "volume": 1,
+      "order": [
+        "intro",
+        "crash beat*2 turn beat*3 fill",
+        "crash beat*2 turn beat*3 fill",
+        "drivecrash drive*6 drivefill",
+        "crash beat*2 turn beat*3 fill"
+      ],
+      "patterns": {
+        "intro": [
+          "k - h - k - h - k - h - k - h -",
+          "k - h - k - h - k - h - k - h h'",
+          "k - h - s - h k' k - h - s - h h'",
+          "k - h - s - h k' k - s s' s - s s"
+        ],
+        "beat": [
+          "k - h - s - h k' k - h - s - h h'"
+        ],
+        "crash": [
+          "c - h - s - h k' k - h - s - h h'"
+        ],
+        "turn": [
+          "k - h - s - h k' k - h - s s' s -"
+        ],
+        "fill": [
+          "k - h - s - h k' k - s s' s - s s"
+        ],
+        "drive": [
+          "k - h k s - h - k - h k s - h o"
+        ],
+        "drivecrash": [
+          "c - h k s - h - k - h k s - h o"
+        ],
+        "drivefill": [
+          "k - h k s - h - k - s s' s s' s s"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "victoire": {
+    "title": "Victoire",
+    "tempo": 150,
+    "key": "A",
+    "stepsPerBeat": 4,
+    "intro": 30,
+    "loop": 0,
+    "channels": [
+      {
+        "name": "mélodie",
+        "instrument": "lead",
+        "volume": 1,
+        "order": ["fanfare"],
+        "patterns": { "fanfare": ["E5 . A5 . C#6 . E6 . . . F#6 . . G#6 . . A6 . . . . . . . . . . . - -"] }
+      },
+      {
+        "name": "harmonie",
+        "instrument": "arp",
+        "volume": 1,
+        "order": ["fanfare"],
+        "patterns": { "fanfare": ["C#5 . E5 . A5 . C#6 . . . A5 . . B5 . . C#6 . . . . . . . . . . . - -"] }
+      },
+      {
+        "name": "basse",
+        "instrument": "bass",
+        "volume": 1,
+        "order": ["fanfare"],
+        "patterns": { "fanfare": ["A2 . . . . . . . . . D3 . . E3 . . A2 . . . . . . . . . . . - -"] }
+      },
+      {
+        "name": "batterie",
+        "volume": 1,
+        "order": ["fanfare"],
+        "patterns": { "fanfare": ["c - s - s - s - - - k - - k - - c - - - - - - - - - - - - -"] }
+      }
+    ]
+  },
+  "niveau": {
+    "title": "Niveau supérieur",
+    "tempo": 150,
+    "key": "A",
+    "stepsPerBeat": 4,
+    "intro": 10,
+    "loop": 0,
+    "channels": [
+      {
+        "name": "mélodie",
+        "instrument": "lead",
+        "volume": 1,
+        "order": ["up"],
+        "patterns": { "up": ["A5 C#6 E6 A6 . . . . - -"] }
+      },
+      {
+        "name": "harmonie",
+        "instrument": "arp",
+        "volume": 0.8,
+        "order": ["up"],
+        "patterns": { "up": ["- A4 C#5 E5 A5 . . . - -"] }
+      },
+      {
+        "name": "basse",
+        "instrument": "bass",
+        "volume": 1,
+        "order": ["up"],
+        "patterns": { "up": ["A2 . . . . . . . - -"] }
+      },
+      {
+        "name": "batterie",
+        "volume": 1,
+        "order": ["up"],
+        "patterns": { "up": ["k - - c - - - - - -"] }
+      }
+    ]
+  },
+  "sauvegarde": {
+    "title": "Sauvegarde réussie",
+    "tempo": 150,
+    "key": "A",
+    "stepsPerBeat": 4,
+    "intro": 20,
+    "loop": 0,
+    "channels": [
+      {
+        "name": "mélodie",
+        "instrument": "lead",
+        "volume": 1,
+        "order": ["pads"],
+        "patterns": { "pads": ["A5 . C#6 . E6 . F#6 . . . E6 . A6 . . . . . - -"] }
+      },
+      {
+        "name": "harmonie",
+        "instrument": "arp",
+        "volume": 1,
+        "order": ["pads"],
+        "patterns": { "pads": ["E5 . A5 . C#6 . D6 . . . C#6 . E6 . . . . . - -"] }
+      },
+      {
+        "name": "basse",
+        "instrument": "bass",
+        "volume": 1,
+        "order": ["pads"],
+        "patterns": { "pads": ["A2 . . . . . D3 . . . A2 . . . . . . . - -"] }
+      },
+      {
+        "name": "batterie",
+        "volume": 1,
+        "order": ["pads"],
+        "patterns": { "pads": ["h - h - h - k - - - s - c - - - - - - -"] }
+      }
+    ]
+  },
+  "erreur": {
+    "title": "Erreur de sauvegarde",
+    "tempo": 150,
+    "key": "A",
+    "stepsPerBeat": 4,
+    "intro": 8,
+    "loop": 0,
+    "channels": [
+      {
+        "name": "mélodie",
+        "instrument": "lead",
+        "volume": 1,
+        "order": ["glitch"],
+        "patterns": { "glitch": ["C6 B5 C6 B5 F5 . . -"] }
+      },
+      {
+        "name": "harmonie",
+        "instrument": "arp",
+        "volume": 1,
+        "order": ["glitch"],
+        "patterns": { "glitch": ["- - - - B4 . . -"] }
+      },
+      {
+        "name": "basse",
+        "instrument": "bass",
+        "volume": 1,
+        "order": ["glitch"],
+        "patterns": { "glitch": ["- - - - F2 . . -"] }
+      },
+      {
+        "name": "batterie",
+        "volume": 1,
+        "order": ["glitch"],
+        "patterns": { "glitch": ["s - - - k - - -"] }
+      }
+    ]
+  },
+  "continue": {
+    "title": "Continue ?",
+    "tempo": 150,
+    "key": "A",
+    "stepsPerBeat": 4,
+    "intro": 40,
+    "loop": 0,
+    "channels": [
+      {
+        "name": "mélodie",
+        "instrument": "lead",
+        "volume": 1,
+        "order": ["ask"],
+        "patterns": {
+          "ask": ["C#6 . . . B5 . . . A5 . . . F#5 . . . D6 . . . C#6 . . . B5 . . . . . . . . . . . . . - -"]
+        }
+      },
+      {
+        "name": "harmonie",
+        "instrument": "pad",
+        "volume": 1,
+        "order": ["ask"],
+        "patterns": {
+          "ask": ["A4 . . . . . . . F#4 . . . . . . . D4 . . . . . . . E4 . . . . . . . . . . . . . - -"]
+        }
+      },
+      {
+        "name": "basse",
+        "instrument": "bass",
+        "volume": 1,
+        "order": ["ask"],
+        "patterns": {
+          "ask": ["F#2 . . . . . . . D2 . . . . . . . B1 . . . . . . . E2 . . . . . . . . . . . . . - -"]
+        }
+      },
+      {
+        "name": "batterie",
+        "volume": 1,
+        "order": ["ask"],
+        "patterns": {
+          "ask": ["k' - - - - - - - k' - - - - - - - k' - - - - - - - c' - - - - - - - - - - - - - - -"]
+        }
+      }
+    ]
+  },
+  "evolution": {
+    "title": "+1 dimension",
+    "tempo": 150,
+    "key": "A",
+    "stepsPerBeat": 4,
+    "intro": 40,
+    "loop": 0,
+    "channels": [
+      {
+        "name": "mélodie",
+        "instrument": "lead",
+        "volume": 1,
+        "order": ["climb lift hit"],
+        "patterns": {
+          "climb": ["A4 . . . C#5 . . . E5 . . . F#5 . . ."],
+          "lift": ["A5 . . . C#6 . . . E6 . . . F#6 . . ."],
+          "hit": ["A6 . . . E6 A6 . -"]
+        }
+      },
+      {
+        "name": "harmonie",
+        "instrument": "arp",
+        "volume": 0.8,
+        "order": ["climb lift hit"],
+        "patterns": {
+          "climb": ["- - E5' A5' - - A5' C#6' - - C#6' E6' - - E6' F#6'"],
+          "lift": ["F#5 A5 C#6 A5 F#5 A5 C#6 E6 E5 G#5 B5 G#5 E5 G#5 B5 D6"],
+          "hit": ["C#6 E6 C#6 E6 B5 C#6 . -"]
+        }
+      },
+      {
+        "name": "basse",
+        "instrument": "bass",
+        "volume": 1,
+        "order": ["climb lift hit"],
+        "patterns": {
+          "climb": ["A2 . . . . . . . A2 . . . . . . ."],
+          "lift": ["F#2 . F#2 . F#2 . F#2 . E2 . E2 . E2 . E2 ."],
+          "hit": ["A2 . . . E2 A2 . -"]
+        }
+      },
+      {
+        "name": "batterie",
+        "volume": 1,
+        "order": ["climb lift hit"],
+        "patterns": {
+          "climb": ["k' - h' - k' - h' - k' - h' - k' - h' h'"],
+          "lift": ["k - h - k - h - k - h - s' s' s s"],
+          "hit": ["c - - - s k - -"]
+        }
+      }
+    ]
+  },
+  "bloc": {
+    "title": "Bloc restauré",
+    "tempo": 150,
+    "key": "C",
+    "stepsPerBeat": 4,
+    "intro": 64,
+    "loop": 0,
+    "channels": [
+      {
+        "name": "mélodie",
+        "instrument": "lead",
+        "volume": 1,
+        "order": ["climb lift head end"],
+        "patterns": {
+          "climb": ["C5 . E5 . G5 . C6 . . . . . . . . ."],
+          "lift": ["F5 . A5 . C6 . F6 . G5 . B5 . D6 . G6 ."],
+          "head": ["C6 . E6 . G6 . A6 . . . G6 . C7 . . ."],
+          "end": [". . . . . . . . . . . . - - - -"]
+        }
+      },
+      {
+        "name": "harmonie",
+        "instrument": "arp",
+        "volume": 0.8,
+        "order": ["climb lift head end"],
+        "patterns": {
+          "climb": ["- - - - - - - - C5' E5' G5' C6' E5' G5' C6' E6'"],
+          "lift": ["C5 . F5 . A5 . C6 . D5 . G5 . B5 . D6 ."],
+          "head": ["C5 E5 G5 C6 C5 E5 G5 C6 C5 E5 G5 C6 C5 E5 G5 C6"],
+          "end": ["C5 E5 G5 C6 E6 . . . . . . . - - - -"]
+        }
+      },
+      {
+        "name": "basse",
+        "instrument": "bass",
+        "volume": 1,
+        "order": ["climb lift head end"],
+        "patterns": {
+          "climb": ["C3 . . . . . . . . . . . . . . ."],
+          "lift": ["F2 . . . . . . . G2 . . . . . . ."],
+          "head": ["C3 . . . . . . . . . . . . . . ."],
+          "end": ["C2 . . . . . . . . . . . - - - -"]
+        }
+      },
+      {
+        "name": "batterie",
+        "volume": 1,
+        "order": ["climb lift head end"],
+        "patterns": {
+          "climb": ["k - - - h - - - k - - - h - - -"],
+          "lift": ["k - - - h - - - k - - - h - h -"],
+          "head": ["k - h - s - h - k - h - s s s s"],
+          "end": ["c - - - - - - - - - - - - - - -"]
+        }
+      }
+    ]
+  },
+  "joueur2": {
+    "title": "Joueur 2",
+    "tempo": 150,
+    "key": "C",
+    "stepsPerBeat": 4,
+    "intro": 24,
+    "loop": 0,
+    "channels": [
+      {
+        "name": "mélodie",
+        "instrument": "lead",
+        "volume": 1,
+        "order": ["call"],
+        "patterns": { "call": ["G5 . . . A5 . . . - - - - - - - - C6 . . . . . - -"] }
+      },
+      {
+        "name": "harmonie",
+        "instrument": "arp",
+        "volume": 1,
+        "order": ["call"],
+        "patterns": { "call": ["- - - - - - - - D6 . . . E6 . . . E6 . . . . . - -"] }
+      },
+      {
+        "name": "basse",
+        "instrument": "bass",
+        "volume": 1,
+        "order": ["call"],
+        "patterns": { "call": ["G2 . . . . . . . . . . . . . . . C3 . . . . . - -"] }
+      },
+      {
+        "name": "batterie",
+        "volume": 1,
+        "order": ["call"],
+        "patterns": { "call": ["h - - - h - - - h - - - h - - - h - - - h - - -"] }
+      }
+    ]
+  }
+}

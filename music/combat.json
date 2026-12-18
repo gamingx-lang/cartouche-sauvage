@@ -1,0 +1,209 @@
+{
+  "title": "Combat",
+  "tempo": 150,
+  "key": "A",
+  "stepsPerBeat": 4,
+  "intro": 16,
+  "loop": 384,
+  "channels": [
+    {
+      "name": "mélodie",
+      "instrument": "lead",
+      "volume": 1,
+      "order": [
+        "turn",
+        "hook answer hook close",
+        "lift soar",
+        "call fall call climb turn"
+      ],
+      "patterns": {
+        "turn": [
+          "E6 . . . . . . . D6 . B5 . G#5 . F#5 ."
+        ],
+        "hook": [
+          "E5 . . A5 . . B5 . C#6 . B5 . A5 . E5 .",
+          "G#5 . . . E5 . . . B5 . . . . . G#5 ."
+        ],
+        "answer": [
+          "A5 . . C#6 . . E6 . F#6 . E6 . C#6 . A5 .",
+          "F#5 . . . A5 . . . D5 . . . . . C#5 ."
+        ],
+        "close": [
+          "F#5 . . A5 . . B5 . D6 . B5 . A5 . F#5 .",
+          "G#5 . . . . . . . E5 . G#5 . B5 . D6 ."
+        ],
+        "lift": [
+          "C#6 . . . . . . . . . B5 . C#6 . E6 .",
+          "D6 . . . . . . . . . C#6 . B5 . A5 .",
+          "C#6 . . . . . . . . . B5 . A5 . F#5 .",
+          "G#5 . . . B5 . . . E6 . . . . . D6 ."
+        ],
+        "soar": [
+          "C#6 . . . . . . . . . B5 . C#6 . E6 .",
+          "F#6 . . . . . . . . . E6 . D6 . C#6 .",
+          "D6 . . . B5 . . . A5 . . . F#5 . . .",
+          "B5 . . . . . . . G#5 . E5 . F#5 . G#5 ."
+        ],
+        "call": [
+          "A5 . F#5 . A5 . . . - - - - - - - -",
+          "B5 . G#5 . B5 . . . - - - - - - - -"
+        ],
+        "fall": [
+          "C#6 . G#5 . C#6 . . . - - - - - - - -",
+          "C#6 . . . B5 . . . A5 . . . F#5 . . ."
+        ],
+        "climb": [
+          "A5 . . . B5 . . . C#6 . . . D6 . . ."
+        ]
+      }
+    },
+    {
+      "name": "harmonie",
+      "instrument": "arp",
+      "volume": 1,
+      "order": [
+        "turn",
+        "hook answer hook close",
+        "lift soar",
+        "call fall call climb turn"
+      ],
+      "patterns": {
+        "turn": [
+          "E4 G#4 B4 D5 E4 G#4 B4 D5 E4 G#4 B4 D5 G#4 B4 D5 E5"
+        ],
+        "hook": [
+          "A3 C#4 E4 A3 C#4 E4 A3 C#4 E4 A3 C#4 E4 A3 C#4 E4 A3",
+          "G#3 B3 E4 G#3 B3 E4 G#3 B3 E4 G#3 B3 E4 G#3 B3 E4 G#3"
+        ],
+        "answer": [
+          "A3 C#4 F#4 A3 C#4 F#4 A3 C#4 F#4 A3 C#4 F#4 A3 C#4 F#4 A3",
+          "A3 D4 F#4 A3 D4 F#4 A3 D4 F#4 A3 D4 F#4 A3 D4 F#4 A3"
+        ],
+        "close": [
+          "A3 D4 F#4 A3 D4 F#4 A3 D4 F#4 A3 D4 F#4 A3 D4 F#4 A3",
+          "G#3 B3 E4 G#3 B3 E4 G#3 B3 E4 G#3 B3 E4 G#3 B3 E4 G#3"
+        ],
+        "lift": [
+          "F#4 C#5 A4 C#5 F#4 C#5 A4 C#5 F#4 C#5 A4 C#5 F#4 C#5 A4 C#5",
+          "F#4 D5 A4 D5 F#4 D5 A4 D5 F#4 D5 A4 D5 F#4 D5 A4 D5",
+          "A4 E5 C#5 E5 A4 E5 C#5 E5 A4 E5 C#5 E5 A4 E5 C#5 E5",
+          "G#4 E5 B4 E5 G#4 E5 B4 E5 G#4 E5 B4 E5 G#4 D5 B4 D5"
+        ],
+        "soar": [
+          "F#4 C#5 A4 C#5 F#4 C#5 A4 C#5 F#4 C#5 A4 C#5 F#4 C#5 A4 C#5",
+          "F#4 D5 A4 D5 F#4 D5 A4 D5 F#4 D5 A4 D5 F#4 D5 A4 D5",
+          "F#4 D5 B4 D5 F#4 D5 B4 D5 F#4 D5 B4 D5 F#4 D5 B4 D5",
+          "G#4 E5 B4 E5 G#4 E5 B4 E5 G#4 E5 B4 E5 G#4 E5 B4 E5"
+        ],
+        "call": [
+          "- - - - - - - - D4 . F#4 . A4 . D5 .",
+          "- - - - - - - - E4 . G#4 . B4 . E5 ."
+        ],
+        "fall": [
+          "- - - - - - - - E4 . G#4 . C#5 . E5 .",
+          "A3 C#4 F#4 A3 C#4 F#4 A3 C#4 F#4 A3 C#4 F#4 A3 C#4 F#4 A3"
+        ],
+        "climb": [
+          "D4 F#4 A4 D5 F#4 B4 D5 F#5 A4 C#5 E5 A5 D5 F#5 A5 D6"
+        ]
+      }
+    },
+    {
+      "name": "basse",
+      "instrument": "bass",
+      "volume": 1,
+      "order": [
+        "turn",
+        "hook answer hook close",
+        "lift soar",
+        "call fall drive climb turn"
+      ],
+      "patterns": {
+        "turn": [
+          "E2 . E2 . E2 . E2 . E2 E2 E2 E2 E3 E3 E3 E3"
+        ],
+        "hook": [
+          "A2 . A2 . A3 . A2 . A2 . A2 . A3 . A2 .",
+          "E2 . E2 . E3 . E2 . E2 . E2 . E3 . E2 ."
+        ],
+        "answer": [
+          "F#2 . F#2 . F#3 . F#2 . F#2 . F#2 . F#3 . F#2 .",
+          "D2 . D2 . D3 . D2 . D2 . D2 . D3 . E2 ."
+        ],
+        "close": [
+          "D2 . D2 . D3 . D2 . D2 . D2 . D3 . D2 .",
+          "E2 . E2 . E3 . E2 . D3 . C#3 . B2 . G#2 ."
+        ],
+        "lift": [
+          "F#2 . F#2 F#2 F#2 . F#2 F#2 F#3 . F#3 F#3 F#2 . F#2 F#2",
+          "D2 . D2 D2 D2 . D2 D2 D3 . D3 D3 D2 . D2 D2",
+          "A2 . A2 A2 A2 . A2 A2 A3 . A3 A3 A2 . A2 A2",
+          "E2 . E2 E2 E2 . E2 E2 E3 . E3 E3 E2 . E2 E2"
+        ],
+        "soar": [
+          "F#2 . F#2 F#2 F#2 . F#2 F#2 F#3 . F#3 F#3 F#2 . F#2 F#2",
+          "D2 . D2 D2 D2 . D2 D2 D3 . D3 D3 D2 . D2 D2",
+          "B2 . B2 B2 B2 . B2 B2 B3 . B3 B3 B2 . B2 B2",
+          "E2 . E2 E2 E2 . E2 E2 E3 . E3 E3 E2 . E2 E2"
+        ],
+        "call": [
+          "D2 . . . . . . . D2 . . D3 . . D2 .",
+          "E2 . . . . . . . E2 . . E3 . . E2 ."
+        ],
+        "fall": [
+          "C#2 . . . . . . . C#2 . . C#3 . . C#2 .",
+          "F#2 . F#2 . F#3 . F#2 . F#2 . F#2 . F#3 . F#2 ."
+        ],
+        "drive": [
+          "D2 . D2 . D3 . D2 . D2 . D2 . D3 . D2 .",
+          "E2 . E2 . E3 . E2 . E2 . E2 . E3 . E2 ."
+        ],
+        "climb": [
+          "D2 . D3 . B1 . B2 . C#2 . C#3 . D2 . D3 ."
+        ]
+      }
+    },
+    {
+      "name": "batterie",
+      "volume": 1,
+      "order": [
+        "roll",
+        "crash beat beat fill crash beat beat fill",
+        "opencrash open open open opencrash open open openfill",
+        "halfcrash half half half crash beat build roll"
+      ],
+      "patterns": {
+        "roll": [
+          "k - s' - s' - s' - s s' s s' s s s s"
+        ],
+        "crash": [
+          "c - h k s - h - k - h k s - h h'"
+        ],
+        "beat": [
+          "k - h k s - h - k - h k s - h h'"
+        ],
+        "fill": [
+          "k - h k s - h - k - s s' s - s s"
+        ],
+        "opencrash": [
+          "c - h k s - h o k - h k s - h o"
+        ],
+        "open": [
+          "k - h k s - h o k - h k s - h o"
+        ],
+        "openfill": [
+          "k - h k s - h o k - s s' s s' s s"
+        ],
+        "halfcrash": [
+          "c - h - h - h - s - h - h - h k"
+        ],
+        "half": [
+          "k - h - h - h - s - h - h - h k"
+        ],
+        "build": [
+          "k - s - k - s - k - s - k - s s'"
+        ]
+      }
+    }
+  ]
+}

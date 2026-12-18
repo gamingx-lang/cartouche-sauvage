@@ -1,0 +1,202 @@
+{
+  "title": "Vallée 16-Bit",
+  "tempo": 108,
+  "key": "G",
+  "stepsPerBeat": 4,
+  "intro": 32,
+  "loop": 576,
+  "channels": [
+    {
+      "name": "mélodie",
+      "instrument": "lead",
+      "volume": 1,
+      "order": [
+        "intro",
+        "a",
+        "a2",
+        "b",
+        "c",
+        "a2"
+      ],
+      "patterns": {
+        "intro": [
+          "- - - - - - - - - - - - - - - -",
+          "- - - - - - - - - - - - - - - -"
+        ],
+        "a": [
+          "D5 . . . B4 . G4 . A4 . B4 . D5 . . .",
+          "F#5 . . . E5 . D5 . A4 . . . - - - -",
+          "G5 . . . F#5 . E5 . B4 . . . E5 . . .",
+          "E5 . D5 . C5 . . . G4 . . . - - - -",
+          "D5 . . . B4 . G4 . A4 . B4 . D5 . E5 .",
+          "F#5 . . . A5 . F#5 . D5 . . . E5 . F#5 .",
+          "G5 . . . E5 . C5 . E5 . . . D5 . C5 .",
+          "D5 . . . . . . . - - - - A4 . B4 ."
+        ],
+        "b": [
+          "B5 . . . . . . . A5 . G5 . F#5 . E5 .",
+          "G5 . . . . . . . E5 . . . - - - -",
+          "D5 . . . G5 . . . B5 . . . A5 . G5 .",
+          "A5 . . . . . . . F#5 . . . D5 . . .",
+          "B5 . . . . . . . A5 . G5 . F#5 . E5 .",
+          "G5 . . . E5 . G5 . C6 . . . B5 . A5 .",
+          "A5 . . . G5 . E5 . C5 . . . E5 . . .",
+          "F#5 . . . . . . . . . . . - - - -"
+        ],
+        "c": [
+          "E5 . G5 . C6 . G5 . E5 . G5 . C6 . G5 .",
+          "F#5 . A5 . D6 . A5 . F#5 . A5 . D6 . A5 .",
+          "G5 . B5 . E6 . B5 . G5 . B5 . E6 . B5 .",
+          "F#5 . . . . . . . D6 . . . A5 . . ."
+        ],
+        "a2": [
+          "D5 . . . B4 . G4 . A4 . B4 . D5 . . .",
+          "F#5 . . . E5 . D5 . A4 . . . - - - -",
+          "G5 . . . F#5 . E5 . B4 . . . E5 . . .",
+          "E5 . D5 . C5 . . . G4 . . . - - - -",
+          "D5 . . . B4 . G4 . A4 . B4 . D5 . E5 .",
+          "F#5 . . . A5 . F#5 . D5 . . . E5 . F#5 .",
+          "G5 . . . E5 . C5 . E5 . . . D5 . C5 .",
+          "D5 . . . C5 . B4 . A4 . . . G4 . . ."
+        ]
+      }
+    },
+    {
+      "name": "harmonie",
+      "instrument": "arp",
+      "volume": 1,
+      "order": [
+        "intro",
+        "a",
+        "a2",
+        "b",
+        "c",
+        "a2"
+      ],
+      "patterns": {
+        "intro": [
+          "G3 B3 D4 G4 D4 B3 G3 B3 G3' B3' D4' G4' D4' B3' G3' B3'",
+          "D4 F#4 A4 D5 A4 F#4 D4 F#4 D4' F#4' A4' D5' A4' F#4' D4' F#4'"
+        ],
+        "a": [
+          "G3 B3 D4 G4 D4 B3 G3 B3 G3' B3' D4' G4' D4' B3' G3' B3'",
+          "D4 F#4 A4 D5 A4 F#4 D4 F#4 D4' F#4' A4' D5' A4' F#4' D4' F#4'",
+          "E4 G4 B4 E5 B4 G4 E4 G4 E4' G4' B4' E5' B4' G4' E4' G4'",
+          "C4 E4 G4 C5 G4 E4 C4 E4 C4' E4' G4' C5' G4' E4' C4' E4'",
+          "G3 B3 D4 G4 D4 B3 G3 B3 G3' B3' D4' G4' D4' B3' G3' B3'",
+          "D4 F#4 A4 D5 A4 F#4 D4 F#4 D4' F#4' A4' D5' A4' F#4' D4' F#4'",
+          "C4 E4 G4 C5 G4 E4 C4 E4 C4' E4' G4' C5' G4' E4' C4' E4'",
+          "D4 F#4 A4 D5 A4 F#4 D4 F#4 D4' F#4' A4' D5' A4' F#4' D4' F#4'"
+        ],
+        "a2": [
+          "G3 B3 D4 G4 D4 B3 G3 B3 G3' B3' D4' G4' D4' B3' G3' B3'",
+          "D4 F#4 A4 D5 A4 F#4 D4 F#4 D4' F#4' A4' D5' A4' F#4' D4' F#4'",
+          "E4 G4 B4 E5 B4 G4 E4 G4 E4' G4' B4' E5' B4' G4' E4' G4'",
+          "C4 E4 G4 C5 G4 E4 C4 E4 C4' E4' G4' C5' G4' E4' C4' E4'",
+          "G3 B3 D4 G4 D4 B3 G3 B3 G3' B3' D4' G4' D4' B3' G3' B3'",
+          "D4 F#4 A4 D5 A4 F#4 D4 F#4 D4' F#4' A4' D5' A4' F#4' D4' F#4'",
+          "C4 E4 G4 C5 G4 E4 C4 E4 C4' E4' G4' C5' G4' E4' C4' E4'",
+          "D4 F#4 A4 D5 A4 F#4 D4 F#4 D4' F#4' A4' D5' A4' F#4' D4' F#4'"
+        ],
+        "b": [
+          "E4 G4 B4 E5 B4 G4 E4 G4 E4' G4' B4' E5' B4' G4' E4' G4'",
+          "C4 E4 G4 C5 G4 E4 C4 E4 C4' E4' G4' C5' G4' E4' C4' E4'",
+          "G3 B3 D4 G4 D4 B3 G3 B3 G3' B3' D4' G4' D4' B3' G3' B3'",
+          "D4 F#4 A4 D5 A4 F#4 D4 F#4 D4' F#4' A4' D5' A4' F#4' D4' F#4'",
+          "E4 G4 B4 E5 B4 G4 E4 G4 E4' G4' B4' E5' B4' G4' E4' G4'",
+          "C4 E4 G4 C5 G4 E4 C4 E4 C4' E4' G4' C5' G4' E4' C4' E4'",
+          "A3 C4 E4 A4 E4 C4 A3 C4 A3' C4' E4' A4' E4' C4' A3' C4'",
+          "D4 F#4 A4 D5 A4 F#4 D4 F#4 D4' F#4' A4' D5' A4' F#4' D4' F#4'"
+        ],
+        "c": [
+          "C4 E4 G4 C5 G4 E4 C4 E4 C4' E4' G4' C5' G4' E4' C4' E4'",
+          "D4 F#4 A4 D5 A4 F#4 D4 F#4 D4' F#4' A4' D5' A4' F#4' D4' F#4'",
+          "E4 G4 B4 E5 B4 G4 E4 G4 E4' G4' B4' E5' B4' G4' E4' G4'",
+          "D4 F#4 A4 D5 A4 F#4 D4 F#4 D4' F#4' A4' D5' A4' F#4' D4' F#4'"
+        ]
+      }
+    },
+    {
+      "name": "basse",
+      "instrument": "bass",
+      "volume": 1,
+      "order": [
+        "intro",
+        "a",
+        "a2",
+        "b",
+        "c",
+        "a2"
+      ],
+      "patterns": {
+        "intro": [
+          "G2 . . . G2 . D3 . G2 . . . D3 . G2 .",
+          "D2 . . . D2 . A2 . D2 . . . A2 . D2 ."
+        ],
+        "a": [
+          "G2 . . . G2 . D3 . G2 . . . D3 . G2 .",
+          "D2 . . . D2 . A2 . D2 . . . A2 . D2 .",
+          "E2 . . . E2 . B2 . E2 . . . B2 . E2 .",
+          "C2 . . . C2 . G2 . C2 . . . G2 . C2 .",
+          "G2 . . . G2 . D3 . G2 . . . D3 . G2 .",
+          "D2 . . . D2 . A2 . D2 . . . A2 . D2 .",
+          "C2 . . . C2 . G2 . C2 . . . G2 . C2 .",
+          "D2 . . . D2 . A2 . D2 . . . A2 . D2 ."
+        ],
+        "a2": [
+          "G2 . . . G2 . D3 . G2 . . . D3 . G2 .",
+          "D2 . . . D2 . A2 . D2 . . . A2 . D2 .",
+          "E2 . . . E2 . B2 . E2 . . . B2 . E2 .",
+          "C2 . . . C2 . G2 . C2 . . . G2 . C2 .",
+          "G2 . . . G2 . D3 . G2 . . . D3 . G2 .",
+          "D2 . . . D2 . A2 . D2 . . . A2 . D2 .",
+          "C2 . . . C2 . G2 . C2 . . . G2 . C2 .",
+          "D2 . . . D2 . A2 . D2 . . . A2 . D2 ."
+        ],
+        "b": [
+          "E2 . . . E2 . B2 . E2 . . . B2 . E2 .",
+          "C2 . . . C2 . G2 . C2 . . . G2 . C2 .",
+          "G2 . . . G2 . D3 . G2 . . . D3 . G2 .",
+          "D2 . . . D2 . A2 . D2 . . . A2 . D2 .",
+          "E2 . . . E2 . B2 . E2 . . . B2 . E2 .",
+          "C2 . . . C2 . G2 . C2 . . . G2 . C2 .",
+          "A2 . . . A2 . E2 . A2 . . . E2 . A2 .",
+          "D2 . . . D2 . A2 . D2 . . . A2 . D2 ."
+        ],
+        "c": [
+          "C2 . . . C2 . G2 . C2 . . . G2 . C2 .",
+          "D2 . . . D2 . A2 . D2 . . . A2 . D2 .",
+          "E2 . . . E2 . B2 . E2 . . . B2 . E2 .",
+          "D2 . . . D2 . A2 . D2 . . . A2 . D2 ."
+        ]
+      }
+    },
+    {
+      "name": "batterie",
+      "volume": 1,
+      "order": [
+        "intro",
+        "crash beat*6 fill",
+        "crash beat*6 fill",
+        "crash beat*6 fill",
+        "crash beat*2 fill",
+        "crash beat*6 fill"
+      ],
+      "patterns": {
+        "intro": [
+          "k - h - - - h - k - h - - - h -",
+          "k - h - s - h - k - h k s - s s"
+        ],
+        "beat": [
+          "k - h - s - h - k - h k s - h -"
+        ],
+        "crash": [
+          "c - h - s - h - k - h k s - h -"
+        ],
+        "fill": [
+          "k - h - s - h k k - s s' s - s s"
+        ]
+      }
+    }
+  ]
+}
